@@ -1,0 +1,4 @@
+gooroom-desktop-mode-switcher source: no-nmu-in-changelog
+gooroom-desktop-mode-switcher source: source-nmu-has-incorrect-version-number
+gooroom-desktop-mode-switcher source: latest-debian-changelog-entry-without-new-date
+gooroom-desktop-mode-switcher source: unknown-field Original-Maintainer
